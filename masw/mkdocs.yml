@@ -64,12 +64,13 @@ plugins:
           site_name: "MASW NX — MASW survey"
           # ⚠️ Queste voci sono di MASW e devono coincidere, lettera per lettera, con le etichette
           # del nav qui sotto: una voce che non coincide non dà errori, resta in italiano e nessuno
-          # avvisa. `mkdocs build` deve stampare «Translated 11 navigation elements» (tutte tranne Home).
+          # avvisa. `mkdocs build` deve stampare «Translated 12 navigation elements» (tutte tranne Home).
           nav_translations:
             Guida rapida (5 minuti): Quick start (5 minutes)
             Tracce: Traces
             Spettro f-v e picking: f-v spectrum and picking
             Inversione: Inversion
+            Analisi congiunta MASW + H/V: Joint MASW + H/V analysis
             Categoria di sottosuolo e parametri: Soil category and parameters
             Relazione, DXF, PDF e crediti: Report, DXF, PDF and credits
             Assistente AI: AI assistant
@@ -118,6 +119,7 @@ nav:
   - Tracce: it/tracce.md
   - Spettro f-v e picking: it/spettri.md
   - Inversione: it/inversione.md
+  - Analisi congiunta MASW + H/V: it/congiunta.md
   - Categoria di sottosuolo e parametri: it/categoria.md
   - Relazione, DXF, PDF e crediti: it/relazione.md
   - Assistente AI: it/assistente.md
