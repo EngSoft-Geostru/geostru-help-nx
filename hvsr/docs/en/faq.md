@@ -47,7 +47,7 @@ The V~s,eq~ calculation was corrected: see [Validation](validazione.md).
 
 ## Can I combine HVSR and MASW?
 
-Joint inversion is not yet in HVSR NX. For now use the [MASW NX](https://help.nx.geostru.ai/masw/) result to fix the layers.
+Yes, in MASW NX. Export the curve from **File → Export to CSV → H/V curve** and import it in the **MASW + H/V** tab of MASW NX: the dispersion curve and the H/V curve constrain the same V~s~ profile together ([Joint analysis](https://help.nx.geostru.ai/masw/en/congiunta/)). In HVSR NX you can also lock in the model a layer known from a MASW survey (see [Model](modello.md)).
 
 ---
 

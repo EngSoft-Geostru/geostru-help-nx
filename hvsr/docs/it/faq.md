@@ -47,7 +47,7 @@ Il calcolo di V~s,eq~ è stato corretto: vedi [Validazione](validazione.md).
 
 ## Posso combinare HVSR e MASW?
 
-L'inversione congiunta non è ancora in HVSR NX. Per ora usa il risultato di [MASW NX](https://help.nx.geostru.ai/masw/) per fissare gli strati.
+Sì, in MASW NX. Esporta la curva dal menu **File → Esporta in CSV → Curva H/V** e importala nella scheda **MASW + H/V** di MASW NX: curva di dispersione e curva H/V vincolano insieme lo stesso profilo di V~s~ ([Analisi congiunta](https://help.nx.geostru.ai/masw/congiunta/)). In HVSR NX puoi anche bloccare nel modello uno strato noto da una MASW (vedi [Modello](modello.md)).
 
 ---
 
