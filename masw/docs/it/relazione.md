@@ -118,6 +118,7 @@ decimale il punto.
 | Azione | Quando viene addebitata |
 |---|---|
 | **Calcola inversione** | Quando le soluzioni vengono consegnate alla pagina, a fine corsa. |
+| **Avvia l'analisi congiunta** | Quando le soluzioni congiunte vengono consegnate, a fine corsa; interrotta o fallita non si paga. |
 | **Genera Word** | A documento prodotto. |
 | **Esporta DXF**, **Esporta PDF** | A file prodotto. |
 | **Messaggio all'assistente** | Quando la risposta arriva. |

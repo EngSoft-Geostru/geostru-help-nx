@@ -38,8 +38,12 @@ geotechnical parameters.
   density in kg/m³); ν is assumed. The curve is weakly sensitive to both.
 - **G~0~, E~d~, M~0~, E are small-strain dynamic moduli.** NSPT (Ohta & Goto) and Qc
   (Jamiolkowski) are empirical correlations inverted from V~s~, indicative only.
-- Not handled: the f-k view and ReMi/f-p of the desktop, passive sources, Love waves, joint
-  inversion with HVSR, the Eurocode 8 category.
+- Not handled: the f-k view and ReMi/f-p of the desktop, passive sources, Love-wave
+  dispersion curves, the Eurocode 8 category.
+- **Joint MASW + H/V analysis**: the model stays 1D; the diffuse-field H/V assumes a diffuse
+  wavefield and the ellipticity Rayleigh waves only; the peak constrains the profile only if it
+  is a stratigraphic resonance. The tests (half-space closed forms, peak at V~s~/4H, recovery of
+  a synthetic site) are in the engine validation document, version 1.3.0.
 
 ## Theoretical basis
 

@@ -11,7 +11,7 @@ you is the **`.maswnx`** file: save it before you leave.
 | **Open…** | Opens a `.maswnx` file, or an Easy-MASW desktop `.mswx`. |
 | **Save** (Ctrl+S) | Overwrites the file opened or saved last; if there is none, it works like **Save as**. |
 | **Save as…** (Ctrl+Shift+S) | Saves the project to a new `.maswnx` file. |
-| **Open the example** | Loads the desktop example project: 24 traces, picking on three modes, inversion already run. |
+| **Open the example** | Loads the example project: 24 traces, picking on three modes, H/V curve and joint MASW + H/V analysis already run. |
 
 ![File menu open: New project, Open with the .maswnx and .mswx extensions, Save with Ctrl+S, Save as with Ctrl+Shift+S and Open the example](img/02-menu-file.png)
 

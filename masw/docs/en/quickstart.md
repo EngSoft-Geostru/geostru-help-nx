@@ -1,8 +1,8 @@
 # Quick start (5 minutes)
 
 Take the full tour with the desktop example project: **24 traces** at 1 m spacing, source
-6 m from the first geophone, the dispersion curve picked on three modes and an inversion
-already run. You do not need to load anything.
+6 m from the first geophone, the dispersion curve picked on three modes, a single-station H/V
+curve and the **joint MASW + H/V analysis** already run. You do not need to load anything.
 
 ## 1. Open the example
 
@@ -38,38 +38,52 @@ bottom of the chart. See [f-v spectrum and picking](spettri.md).
 
 Open the **Inversion** tab. At the top is the **Initial model**: six layers with
 thicknesses, initial V~s~ and the bounds within which the inversion searched them. Below is
-the solution navigator: **Solution 1 / 200**, the best one, with **Misfit 0.0795** and
-**Error % 0.211 %**.
+the solution navigator: **Solution 1 / 200**, the best one, with **Misfit 1.0029** and
+**Error % 0.212 %**. They are the solutions of the joint analysis, which replace those of the
+inversion: the misfit is that of the joint objective function, the percentage error is on the
+picking.
 
-![Inversion tab of the example: six-layer initial model, navigator with solution 1 of 200, misfit 0.0795 and error 0.211 %, and the three charts below](img/27-esempio-inversione.png)
+![Inversion tab of the example: six-layer initial model, navigator with solution 1 of 200, misfit 1.0029 and error 0.212 %](img/27-esempio-inversione.png)
 
 Scroll down: the three charts show the f-v map with the theoretical curves of the solution,
 the observed and computed curves, and the **Vs profile**. Hover over the profile to read
 depth, V~s~ and layer. Further down are the **Model of the selected solution** table and the
 stratigraphic column. See [Inversion](inversione.md).
 
-## 5. Read the category
+## 5. Look at the joint MASW + H/V analysis
+
+Open the **MASW + H/V** tab. At the top is the example's **H/V curve**, with f~0~ = 4.35 Hz;
+further down the comparison between the observed curve and the model, and the results of the
+three searches: the joint one finds f~0~ at 4.40 Hz. **Analysis verification** tells, indicator
+by indicator, what is within norm and what needs assessing.
+
+![MASW + H/V tab of the example: observed H/V curve with the curves of the three searches and the three Vs profiles](img/31-congiunta-risultati.png)
+
+See [Joint MASW + H/V analysis](congiunta.md).
+
+## 6. Read the category
 
 Open the **Soil category** tab. With the foundation at 0 m the example gives
-**V~s,eq~ = 290.99 m/s**, **H = 30 m** and category **C** under NTC 2018; the category row is
+**V~s,eq~ = 290.30 m/s**, **H = 30 m** and category **C** under NTC 2018; the category row is
 highlighted in the table.
 
-![Soil category tab of the example: category C, foundation depth 0 m, Vs,eq 290.99 m/s and H 30 m, NTC 2018](img/28-esempio-categoria.png)
+![Soil category tab of the example: category C, foundation depth 0 m, Vs,eq 290.30 m/s and H 30 m, NTC 2018](img/28-esempio-categoria.png)
 
 Try typing **3** in **Foundation depth**: V~s,eq~ is recomputed below the foundation. Press
 **NTC 2008** for the classification based on V~s,30~. See
 [Soil category and parameters](categoria.md).
 
-## 6. Look at the report
+## 7. Look at the report
 
 Open the **Report** tab. On the right the **Preview** shows the laid-out document, free of
 charge: scroll through it. When it is right, **Generate Word** downloads the `.docx`.
 
 !!! note "This action uses credits"
-    **Generate Word**, **Export DXF**, **Export PDF** and **Run inversion** use NX credits;
+    **Generate Word**, **Export DXF**, **Export PDF**, **Run inversion** and **Start the joint
+    analysis** use NX credits;
     everything else in this guide is free. If the operation fails nothing is charged.
 
-## 7. Save the project
+## 8. Save the project
 
 **File → Save as…** (Ctrl+Shift+S) saves the project to a `.maswnx` file on your computer;
 from then on **File → Save** (Ctrl+S) overwrites the same file. Do it before closing: the

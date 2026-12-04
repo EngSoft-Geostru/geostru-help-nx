@@ -38,8 +38,12 @@ e parametri geotecnici stimati.
   densità in kg/m³); ν è assunto. La curva è debolmente sensibile a entrambi.
 - **G~0~, E~d~, M~0~, E sono moduli dinamici a piccole deformazioni.** NSPT (Ohta e Goto) e
   Qc (Jamiolkowski) sono correlazioni empiriche invertite da V~s~, indicative.
-- Non sono trattati: la vista f-k e ReMi/f-p del desktop, le sorgenti passive, le onde di
-  Love, l'inversione congiunta con l'HVSR, la categoria secondo l'Eurocodice 8.
+- Non sono trattati: la vista f-k e ReMi/f-p del desktop, le sorgenti passive, le curve di
+  dispersione di Love, la categoria secondo l'Eurocodice 8.
+- **Analisi congiunta MASW + H/V**: il modello resta 1D; l'H/V da campo diffuso presuppone un
+  campo d'onde diffuso e l'ellitticità solo onde di Rayleigh; il picco vincola il profilo solo
+  se è una risonanza stratigrafica. Le prove (forme chiuse del semispazio, picco a V~s~/4H,
+  recupero di un sito sintetico) sono nel documento di validazione del motore, versione 1.3.0.
 
 ## Basi teoriche
 

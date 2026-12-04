@@ -11,7 +11,7 @@ il file **`.maswnx`**: salvalo prima di uscire.
 | **Apri…** | Apre un file `.maswnx`, oppure un `.mswx` di Easy-MASW desktop. |
 | **Salva** (Ctrl+S) | Riscrive il file aperto o salvato per ultimo; se non ce n'è uno, fa come **Salva con nome**. |
 | **Salva con nome…** (Ctrl+Maiusc+S) | Salva il progetto in un nuovo file `.maswnx`. |
-| **Apri l'esempio** | Carica il progetto di esempio del desktop: 24 tracce, picking su tre modi, inversione eseguita. |
+| **Apri l'esempio** | Carica il progetto di esempio: 24 tracce, picking su tre modi, curva H/V e analisi congiunta MASW + H/V eseguita. |
 
 ![Menu File aperto: Nuovo progetto, Apri con le estensioni .maswnx e .mswx, Salva con Ctrl+S, Salva con nome con Ctrl+Shift+S e Apri l'esempio](img/02-menu-file.png)
 

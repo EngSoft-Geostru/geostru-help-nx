@@ -6,10 +6,30 @@ from the traces recorded by the geophone line to the **phase velocity – freque
 profile, up to the equivalent velocity V~s,eq~, the **subsoil category** (Italian NTC 2018 and
 NTC 2008), the dynamic elastic parameters and the Word report. It is the GeoStru Easy-MASW
 desktop program brought to the browser, with the calculation checked against the desktop and
-the differences declared.
+the differences declared. It also runs the **joint MASW + H/V analysis**: the dispersion curve
+and a single-station H/V curve constrain the same profile together.
 
 [**Open the app**](https://nx.geostru.ai/masw/){ .md-button .md-button--primary }
 [Quick start](quickstart.md){ .md-button }
+
+## Highlight: joint MASW + H/V analysis
+
+Dispersion resolves the shallow part of the profile well; a single-station H/V measurement on
+the same site carries the **resonance**, that is thickness and contrast of the cover, often
+deeper than the array can reach. The **MASW + H/V** tab uses both:
+
+- **diffuse-field H/V** (Sánchez-Sesma et al., 2011): body, Rayleigh and Love waves with soil
+  damping, or the Rayleigh ellipticity if that is what you measured;
+- **three searches** within the same bounds of the layer table: dispersion only, H/V curve only,
+  joint, each with a local refinement;
+- a **verification** that is not reduced to a score: the H/V curve predicted from MASW alone,
+  parameter identifiability, perturbed fixed assumptions, weights, stability of the calculation.
+
+The **example** (File → Open the example) already has the H/V curve and the analysis run: open
+the tab and look at the results without spending credits. Everything in
+[Joint MASW + H/V analysis](congiunta.md).
+
+![Joint analysis of the example: observed H/V curve with the curves of the best models of the three searches and the three Vs profiles](img/31-congiunta-risultati.png)
 
 ## Who it is for
 
@@ -19,7 +39,7 @@ for the seismic characterisation of the site, small-strain elastic parameters.
 
 ## How you work
 
-Six tabs, left to right, follow the order of the job:
+Seven tabs, left to right, follow the order of the job:
 
 1. **General data** — client, site, location, operator, date, WGS84 coordinates, elevation,
    survey description and your **Consulting firm** letterhead. They open the report.
@@ -29,14 +49,16 @@ Six tabs, left to right, follow the order of the job:
    **Automatic** picking on the ridges, over one or more modes.
 4. **Inversion** — you set the initial model (or let **Propose layers** build it), run the
    calculation, browse the solutions and look at the V~s~ profile and stratigraphic column.
-5. **Soil category** — V~s,eq~, H, subsoil category, elastic parameters, NSPT and Qc
+5. **MASW + H/V** — you import the H/V curve of the single-station measurement, compare it with
+   the model and run the **joint analysis**, with its verification. Optional.
+6. **Soil category** — V~s,eq~, H, subsoil category, elastic parameters, NSPT and Qc
    correlations, 1D transfer function.
-6. **Report** — preview, Word, DXF and PDF drawings, CSV data.
+7. **Report** — preview, Word, DXF and PDF drawings, CSV data.
 
 At the top are the **File** menu, the **?** help button, the **Assistant**, **GeoDropbox**,
 the language and the user menu.
 
-![MASW NX window: top bar with File, help, Assistant and GeoDropbox, the six tabs and the General data tab with the survey data, WGS84 coordinates and the consulting firm](img/01-dati-generali.png)
+![MASW NX window: top bar with File, help, Assistant and GeoDropbox, the seven tabs and the General data tab with the survey data, WGS84 coordinates and the consulting firm](img/01-dati-generali.png)
 
 In the **General data** tab latitude and longitude are entered in **decimal degrees** in
 WGS84 (for example 41.76903 and 12.70695) and **elevation** in m a.s.l. They are descriptive
@@ -52,6 +74,8 @@ reminds you that the tab has pending edits.
 - **Synthetic model**: the theoretical curves of a trial profile, overlaid on the map.
 - **Inversion** of the dispersion curve with the Nelder–Mead simplex: V~s~ and V~p~ profile in
   plane-parallel layers, with misfit and percentage error of each solution.
+- **Joint MASW + H/V analysis**: diffuse-field H/V or Rayleigh ellipticity, three neighbourhood
+  searches (Sambridge, 1999) with Nelder–Mead refinement, verification of the analysis.
 - **V~s,eq~** and depth H of the bedrock (NTC 2018), **V~s,30~** (NTC 2008), subsoil category.
 - For each layer: ρ, ν, G~0~, E~d~, M~0~, E; NSPT (Ohta & Goto) and Qc (Jamiolkowski)
   estimated from V~s~.
@@ -74,7 +98,10 @@ The formulas are in [Theory](teoria.md); the test cases in [Validation](validazi
 - The result depends on the **picking**: a higher mode mistaken for the fundamental
   overestimates V~s~.
 - It handles **active** MASW with Rayleigh waves. It does not handle passive sources (ReMi),
-  Love waves, the f-k view or joint inversion with HVSR.
+  the f-k view or Love-wave dispersion curves.
+- In the joint analysis the **H/V peak** constrains the model only if it really is a
+  stratigraphic resonance: an anthropic or topographic peak constrains a profile that does not
+  exist.
 - The moduli are **dynamic**, at small strain; NSPT and Qc are empirical correlations,
   indicative only.
 
@@ -82,11 +109,12 @@ The full list is in [Validation](validazione.md#scope-and-limits) and in the [FA
 
 ## What uses credits
 
-MASW NX runs on **NX credits**. Four actions use them:
+MASW NX runs on **NX credits**. Five actions use them:
 
 | Action | Where |
 |---|---|
 | **Run inversion** | Inversion tab |
+| **Start the joint analysis** | MASW + H/V tab |
 | **Generate Word** | Report tab |
 | **Export DXF** / **Export PDF** | Report tab, and DXF / PDF of the column in the Inversion tab |
 | Each **message to the assistant** | Assistant panel |

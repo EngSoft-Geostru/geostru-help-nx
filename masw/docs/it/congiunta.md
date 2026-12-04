@@ -8,6 +8,13 @@ raggiunga lo stendimento.
 Caricare la curva, confrontarla con il modello e scegliere le impostazioni è gratuito; **Avvia l'analisi congiunta**
 consuma crediti e si paga solo se consegna le soluzioni.
 
+!!! tip "Provala subito con l'esempio"
+    **File → Apri l'esempio** carica un progetto che ha già la curva H/V e l'analisi congiunta
+    eseguita: apri la scheda **MASW + H/V** e sfoglia curva, risultati e verifica senza spendere
+    crediti. Per rifare la corsa basta **Avvia l'analisi congiunta**.
+
+![Scheda MASW + H/V dell'esempio: la curva H/V nel progetto, i dati letti dal file e le scelte d'uso nel calcolo](img/35-congiunta-scheda.png)
+
 !!! note "Cosa serve prima"
     Il **picking** della curva di dispersione (scheda Spettri) e il **modello iniziale** con le V~s~ stimate (scheda
     Inversione). I limiti di V~s~ e di spessore e la freccia «V~s~ non diminuisce con la profondità» sono quelli della
@@ -78,8 +85,12 @@ Con lo stesso **seme**, gli stessi dati e le stesse impostazioni la corsa si rip
 3. la ricerca **congiunta**, che parte anche dai migliori modelli delle prime due.
 
 Ogni ricerca è una **ricerca per vicinati** (Sambridge, 1999) sugli stessi limiti della tabella degli strati, seguita
-da una rifinitura locale del modello migliore. La barra dice la fase e l'iterazione; **Interrompi** ferma la corsa senza
-addebito. Con le impostazioni predefinite la corsa dura in genere meno di un minuto.
+da una rifinitura locale del modello migliore. La card **Corsa dell'analisi** mostra le quattro fasi (le tre ricerche e
+la verifica) con il numero di modelli di ciascuna: la fase in corso è evidenziata, quelle concluse hanno il segno di
+spunta. Sotto, la barra dà l'avanzamento complessivo, l'iterazione, il misfit migliore e il tempo trascorso.
+**Interrompi** ferma la corsa senza addebito. Con le impostazioni predefinite la corsa dura in genere pochi minuti.
+
+![Corsa dell'analisi in avanzamento: sola dispersione conclusa, ricerca sulla sola curva H/V in corso, barra con iterazione, misfit e tempo trascorso](img/33-congiunta-corsa.png)
 
 Alla fine le **soluzioni congiunte prendono il posto di quelle dell'inversione**: le sfogli nella scheda Inversione, e
 categoria e relazione usano la soluzione scelta come sempre. Se poi lanci un'inversione normale, le sue soluzioni
@@ -100,6 +111,8 @@ indicatore dice una cosa sola, con la sua soglia («nella norma» / «da valutar
 | **Parametri** | Per ogni V~s~ e spessore: valore congiunto, sensibilità ai dati MASW e H/V, incertezza locale, e media, σ, CV e percentili nei modelli della sola MASW. |
 | **Correlazioni e rango** | Valori singolari, rango e condizionamento del problema linearizzato; coppie di parametri correlate e matrice delle correlazioni. |
 | **Robustezza** | Sei ipotesi fisse perturbate (ν ± 0,05, densità superficiale ± 10 %, profondità delle interfacce ± 10 %) con lo spostamento di f~0~; pesi diversi; stabilità del calcolo diretto. |
+
+![Verifica dell'analisi, scheda Sintesi: gli indicatori per ambito con valore ed esito](img/34-congiunta-sintesi.png)
 
 ![Correlazioni e rango: valori singolari, coppie correlate e matrice delle correlazioni](img/32-congiunta-correlazioni.png)
 

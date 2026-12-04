@@ -7,6 +7,13 @@ that is the thickness and contrast of the cover, often deeper than the array can
 Loading the curve, comparing it with the model and choosing the settings is free; **Start the joint analysis** uses credits
 and is charged only if it delivers the solutions.
 
+!!! tip "Try it now with the example"
+    **File → Open the example** loads a project that already has the H/V curve and the joint
+    analysis run: open the **MASW + H/V** tab and browse curve, results and verification without
+    spending credits. To run it again just press **Start the joint analysis**.
+
+![MASW + H/V tab of the example: the H/V curve in the project, the data read from the file and the choices for its use in the calculation](img/35-congiunta-scheda.png)
+
 !!! note "What you need first"
     The **picking** of the dispersion curve (Spectra tab) and the **initial model** with estimated V~s~ (Inversion tab).
     The V~s~ and thickness limits and the "V~s~ does not decrease with depth" arrow are those of the layer table: the
@@ -76,8 +83,12 @@ With the same **seed**, data and settings the run repeats identically; empty = r
 3. the **joint** search, which also starts from the best models of the first two.
 
 Each search is a **neighbourhood search** (Sambridge, 1999) within the same limits of the layer table, followed by a
-local refinement of the best model. The bar shows phase and iteration; **Stop** halts the run with no charge. With the
-default settings a run usually takes less than a minute.
+local refinement of the best model. The **Analysis run** card shows the four phases (the three searches and the
+verification) with the number of models of each: the running phase is highlighted, the finished ones have a tick.
+Below, the bar gives the overall progress, the iteration, the best misfit and the elapsed time. **Stop** halts the run
+with no charge. With the default settings a run usually takes a few minutes.
+
+![Analysis run in progress: dispersion only finished, H/V-curve-only search running, bar with iteration, misfit and elapsed time](img/33-congiunta-corsa.png)
 
 At the end the **joint solutions replace those of the inversion**: you browse them in the Inversion tab, and category
 and report use the chosen solution as usual. If you later run a normal inversion, its solutions replace the joint ones
@@ -98,6 +109,8 @@ indicator says one thing, with its threshold ("within norm" / "to be assessed").
 | **Parameters** | For each V~s~ and thickness: joint value, sensitivity to MASW and H/V data, local uncertainty, and mean, σ, CV and percentiles in the dispersion-only models. |
 | **Correlations and rank** | Singular values, rank and condition number of the linearised problem; correlated parameter pairs and correlation matrix. |
 | **Robustness** | Six perturbed fixed assumptions (ν ± 0.05, surface density ± 10 %, interface depths ± 10 %) with the shift of f~0~; different weights; stability of the forward calculation. |
+
+![Analysis verification, Summary tab: the indicators by area with value and outcome](img/34-congiunta-sintesi.png)
 
 ![Correlations and rank: singular values, correlated pairs and correlation matrix](img/32-congiunta-correlazioni.png)
 

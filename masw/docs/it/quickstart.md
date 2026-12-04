@@ -1,8 +1,9 @@
 # Guida rapida (5 minuti)
 
 Fai il giro completo con il progetto di esempio del desktop: **24 tracce** a passo 1 m,
-sorgente a 6 m dal primo geofono, il picking della curva di dispersione su tre modi e
-un'inversione già eseguita. Non serve caricare nulla.
+sorgente a 6 m dal primo geofono, il picking della curva di dispersione su tre modi, una curva
+H/V a stazione singola e l'**analisi congiunta MASW + H/V** già eseguita. Non serve caricare
+nulla.
 
 ## 1. Apri l'esempio
 
@@ -37,38 +38,51 @@ grafico. Vedi [Spettro f-v e picking](spettri.md).
 
 Apri la scheda **Inversione**. In alto c'è il **Modello iniziale**: sei strati con spessori,
 V~s~ iniziali e i limiti entro cui l'inversione li ha cercati. Sotto, il navigatore delle
-soluzioni: **Soluzione 1 / 200**, la migliore, con **Misfit 0,0795** ed **Errore % 0,211 %**.
+soluzioni: **Soluzione 1 / 200**, la migliore, con **Misfit 1,0029** ed **Errore % 0,212 %**.
+Sono le soluzioni dell'analisi congiunta, che prendono il posto di quelle dell'inversione: il
+misfit è quello della funzione obiettivo congiunta, l'errore percentuale è sul picking.
 
-![Scheda Inversione dell'esempio: modello iniziale a sei strati, navigatore con la soluzione 1 di 200, misfit 0,0795 ed errore 0,211 %, e sotto i tre grafici](img/27-esempio-inversione.png)
+![Scheda Inversione dell'esempio: modello iniziale a sei strati, navigatore con la soluzione 1 di 200, misfit 1,0029 ed errore 0,212 %](img/27-esempio-inversione.png)
 
 Scorri: i tre grafici mostrano la mappa f-v con le curve teoriche della soluzione, le curve
 osservate e calcolate, il **Profilo Vs**. Passa il mouse sul profilo per leggere profondità,
 V~s~ e strato. Più in basso la tabella **Modello della soluzione scelta** e la colonna
 stratigrafica. Vedi [Inversione](inversione.md).
 
-## 5. Leggi la categoria
+## 5. Guarda l'analisi congiunta MASW + H/V
+
+Apri la scheda **MASW + H/V**. In alto la **curva H/V** dell'esempio, con f~0~ = 4,35 Hz; più
+sotto il confronto fra la curva osservata e il modello, e i risultati delle tre ricerche: la
+congiunta ritrova f~0~ a 4,40 Hz. La **Verifica dell'analisi** dice indicatore per indicatore
+che cosa è nella norma e che cosa va valutato.
+
+![Scheda MASW + H/V dell'esempio: curva H/V osservata con le curve delle tre ricerche e i tre profili Vs](img/31-congiunta-risultati.png)
+
+Vedi [Analisi congiunta MASW + H/V](congiunta.md).
+
+## 6. Leggi la categoria
 
 Apri la scheda **Categoria del suolo**. Con il piano di posa a 0 m l'esempio dà
-**V~s,eq~ = 290,99 m/s**, **H = 30 m** e categoria **C** secondo le NTC 2018; la riga della
+**V~s,eq~ = 290,30 m/s**, **H = 30 m** e categoria **C** secondo le NTC 2018; la riga della
 categoria è evidenziata nella tabella.
 
-![Scheda Categoria del suolo dell'esempio: categoria C, piano di posa 0 m, Vs,eq 290,99 m/s e H 30 m, NTC 2018](img/28-esempio-categoria.png)
+![Scheda Categoria del suolo dell'esempio: categoria C, piano di posa 0 m, Vs,eq 290,30 m/s e H 30 m, NTC 2018](img/28-esempio-categoria.png)
 
 Prova a scrivere **3** in **Profondità piano di posa**: V~s,eq~ si ricalcola sotto il piano di
 posa. Premi **NTC 2008** per la classificazione con V~s,30~. Vedi
 [Categoria di sottosuolo e parametri](categoria.md).
 
-## 6. Guarda la relazione
+## 7. Guarda la relazione
 
 Apri la scheda **Relazione**. A destra l'**Anteprima** mostra il documento impaginato, gratis:
 scorrila. Quando va bene, **Genera Word** scarica il `.docx`.
 
 !!! note "Questa azione consuma crediti"
-    **Genera Word**, **Esporta DXF**, **Esporta PDF** e **Calcola inversione** consumano
-    crediti NX; tutto il resto di questa guida è gratuito. Se l'operazione non va a buon
+    **Genera Word**, **Esporta DXF**, **Esporta PDF**, **Calcola inversione** e **Avvia
+    l'analisi congiunta** consumano crediti NX; tutto il resto di questa guida è gratuito. Se l'operazione non va a buon
     fine non viene addebitato nulla.
 
-## 7. Salva il progetto
+## 8. Salva il progetto
 
 **File → Salva con nome…** (Ctrl+Maiusc+S) salva il progetto in un file `.maswnx` sul tuo
 computer; da lì in poi **File → Salva** (Ctrl+S) riscrive lo stesso file. Fallo prima di

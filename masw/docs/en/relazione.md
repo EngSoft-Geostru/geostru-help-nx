@@ -120,6 +120,7 @@ separator the point.
 | Action | When it is charged |
 |---|---|
 | **Run inversion** | When the solutions are delivered to the page, at the end of the run. |
+| **Start the joint analysis** | When the joint solutions are delivered, at the end of the run; stopped or failed is not charged. |
 | **Generate Word** | When the document is produced. |
 | **Export DXF**, **Export PDF** | When the file is produced. |
 | **Message to the assistant** | When the reply arrives. |

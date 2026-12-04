@@ -6,10 +6,30 @@ tracce registrate dallo stendimento di geofoni allo **spettro velocità di fase 
 del profilo di V~s~, fino alla velocità equivalente V~s,eq~, alla **categoria di sottosuolo**
 (NTC 2018 e NTC 2008), ai parametri elastici dinamici e alla relazione Word. È il programma
 desktop Easy-MASW di GeoStru portato nel browser, con il calcolo verificato contro quello del
-desktop e le differenze dichiarate.
+desktop e le differenze dichiarate. In più fa l'**analisi congiunta MASW + H/V**: la curva di
+dispersione e una curva H/V a stazione singola vincolano insieme lo stesso profilo.
 
 [**Apri l'app**](https://nx.geostru.ai/masw/){ .md-button .md-button--primary }
 [Guida rapida](quickstart.md){ .md-button }
+
+## In evidenza: analisi congiunta MASW + H/V
+
+La dispersione risolve bene la parte superficiale del profilo; una misura H/V a stazione
+singola sullo stesso sito porta la **risonanza**, cioè spessore e contrasto della copertura,
+spesso più in profondità di quanto arrivi lo stendimento. La scheda **MASW + H/V** le usa
+insieme:
+
+- **H/V da campo diffuso** (Sánchez-Sesma et al., 2011): onde di volume, Rayleigh e Love con lo
+  smorzamento del terreno, oppure l'ellitticità di Rayleigh se è quella che hai misurato;
+- **tre ricerche** sugli stessi limiti della tabella degli strati: sola dispersione, sola curva
+  H/V, congiunta, ciascuna con una rifinitura locale;
+- una **verifica** che non si riduce a un voto: la curva H/V prevista dalla sola MASW,
+  identificabilità dei parametri, ipotesi fisse perturbate, pesi, stabilità del calcolo.
+
+L'**esempio** (File → Apri l'esempio) ha già la curva H/V e l'analisi eseguita: apri la scheda
+e guarda i risultati senza spendere crediti. Tutto in [Analisi congiunta MASW + H/V](congiunta.md).
+
+![Analisi congiunta dell'esempio: curva H/V osservata con le curve dei migliori modelli delle tre ricerche e i tre profili Vs](img/31-congiunta-risultati.png)
 
 ## A chi serve
 
@@ -20,7 +40,7 @@ deformazioni.
 
 ## Come si lavora
 
-Sei schede, da sinistra a destra, seguono l'ordine del lavoro:
+Sette schede, da sinistra a destra, seguono l'ordine del lavoro:
 
 1. **Dati generali** — committente, cantiere, località, operatore, data, coordinate WGS84,
    altitudine, descrizione della prova e l'intestazione del tuo **Studio tecnico**. Aprono la
@@ -31,14 +51,16 @@ Sei schede, da sinistra a destra, seguono l'ordine del lavoro:
    o con il picking **Automatico** sulle creste, anche su più modi.
 4. **Inversione** — imposti il modello iniziale (o lo fai proporre con **Proponi strati**),
    lanci il calcolo, sfogli le soluzioni e guardi profilo V~s~ e colonna stratigrafica.
-5. **Categoria del suolo** — V~s,eq~, H, categoria di sottosuolo, parametri elastici,
+5. **MASW + H/V** — importi la curva H/V della misura a stazione singola, la confronti con il
+   modello e lanci l'**analisi congiunta**, con la sua verifica. Facoltativa.
+6. **Categoria del suolo** — V~s,eq~, H, categoria di sottosuolo, parametri elastici,
    correlazioni NSPT e Qc, funzione di trasferimento 1D.
-6. **Relazione** — anteprima, Word, disegni DXF e PDF, dati in CSV.
+7. **Relazione** — anteprima, Word, disegni DXF e PDF, dati in CSV.
 
 In alto ci sono il menu **File**, il pulsante **?** dell'aiuto, l'**Assistente**,
 **GeoDropbox**, la lingua e il menu utente.
 
-![Finestra di MASW NX: barra in alto con File, aiuto, Assistente e GeoDropbox, le sei schede e la scheda Dati generali con i dati della prova, le coordinate WGS84 e lo Studio tecnico](img/01-dati-generali.png)
+![Finestra di MASW NX: barra in alto con File, aiuto, Assistente e GeoDropbox, le sette schede e la scheda Dati generali con i dati della prova, le coordinate WGS84 e lo Studio tecnico](img/01-dati-generali.png)
 
 Nella scheda **Dati generali** latitudine e longitudine si scrivono in **gradi decimali**
 nel sistema WGS84 (per esempio 41.76903 e 12.70695) e l'**altitudine** è in m s.l.m. Sono
@@ -54,6 +76,8 @@ campi descrittivi: nessun calcolo li legge. Premi **Salva** per registrarli; il 
 - **Modello sintetico**: le curve teoriche di un profilo di prova, sovrapposte alla mappa.
 - **Inversione** della curva di dispersione con il simplesso di Nelder e Mead: profilo di
   V~s~ e V~p~ a strati piano-paralleli, con misfit ed errore percentuale di ogni soluzione.
+- **Analisi congiunta MASW + H/V**: H/V da campo diffuso o ellitticità di Rayleigh, tre ricerche
+  per vicinati (Sambridge, 1999) con rifinitura di Nelder e Mead, verifica dell'analisi.
 - **V~s,eq~** e profondità H del substrato (NTC 2018), **V~s,30~** (NTC 2008), categoria di
   sottosuolo.
 - Per ogni strato: ρ, ν, G~0~, E~d~, M~0~, E; NSPT (Ohta e Goto) e Qc (Jamiolkowski)
@@ -77,8 +101,10 @@ Le formule sono in [Cenni teorici](teoria.md); i casi di prova in
   affidabilità: sotto, il profilo è estrapolato.
 - Il risultato dipende dal **picking**: un modo superiore scambiato per il fondamentale
   sovrastima V~s~.
-- Tratta la MASW **attiva** con onde di Rayleigh. Non tratta sorgenti passive (ReMi), onde di
-  Love, la vista f-k, l'inversione congiunta con l'HVSR.
+- Tratta la MASW **attiva** con onde di Rayleigh. Non tratta sorgenti passive (ReMi), la vista
+  f-k, le curve di dispersione di Love.
+- Nell'analisi congiunta il **picco H/V** vincola il modello solo se è davvero una risonanza
+  stratigrafica: un picco antropico o topografico vincola un profilo che non c'è.
 - I moduli sono **dinamici**, a piccole deformazioni; NSPT e Qc sono correlazioni empiriche,
   indicative.
 
@@ -87,11 +113,12 @@ L'elenco completo è in [Validazione](validazione.md#campi-dimpiego-e-limiti) e 
 
 ## Che cosa consuma crediti
 
-MASW NX funziona a **crediti NX**. Li consumano quattro azioni:
+MASW NX funziona a **crediti NX**. Li consumano cinque azioni:
 
 | Azione | Dove |
 |---|---|
 | **Calcola inversione** | scheda Inversione |
+| **Avvia l'analisi congiunta** | scheda MASW + H/V |
 | **Genera Word** | scheda Relazione |
 | **Esporta DXF** / **Esporta PDF** | scheda Relazione, e DXF / PDF della colonna nella scheda Inversione |
 | Ogni **messaggio all'assistente** | pannello Assistente |
@@ -129,8 +156,8 @@ uso.
 
 1. [Guida rapida](quickstart.md) — l'esempio, dall'apertura alla categoria.
 2. [Tracce](tracce.md) e [Spettro f-v e picking](spettri.md) — i dati.
-3. [Inversione](inversione.md) e [Categoria di sottosuolo e parametri](categoria.md) — i
-   risultati.
+3. [Inversione](inversione.md), [Analisi congiunta MASW + H/V](congiunta.md) e
+   [Categoria di sottosuolo e parametri](categoria.md) — i risultati.
 4. [Relazione, DXF, PDF e crediti](relazione.md), [Assistente AI](assistente.md),
    [File](file.md).
 5. [Cenni teorici](teoria.md), [Validazione e differenze dal desktop](validazione.md),
