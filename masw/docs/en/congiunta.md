@@ -10,7 +10,9 @@ and is charged only if it delivers the solutions.
 !!! tip "Try it now with the example"
     **File → Open the example** loads a project that already has the H/V curve and the joint
     analysis run: open the **MASW + H/V** tab and browse curve, results and verification without
-    spending credits. To run it again just press **Start the joint analysis**.
+    spending credits. To run it again just press **Start the joint analysis**. The full walk-through, with the numbers
+    and a screenshot for each step, is in [H/V worked example](hv-esempio.md); models and thresholds in
+    [Theory of the H/V analysis](hv-teoria.md).
 
 ![MASW + H/V tab of the example: the H/V curve in the project, the data read from the file and the choices for its use in the calculation](img/35-congiunta-scheda.png)
 

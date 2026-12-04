@@ -27,7 +27,9 @@ insieme:
   identificabilità dei parametri, ipotesi fisse perturbate, pesi, stabilità del calcolo.
 
 L'**esempio** (File → Apri l'esempio) ha già la curva H/V e l'analisi eseguita: apri la scheda
-e guarda i risultati senza spendere crediti. Tutto in [Analisi congiunta MASW + H/V](congiunta.md).
+e guarda i risultati senza spendere crediti. Come si usa in [Analisi congiunta MASW + H/V](congiunta.md), l'esempio
+commentato passo per passo in [Esempio di calcolo H/V](hv-esempio.md), modelli e soglie in
+[Basi teoriche dell'analisi H/V](hv-teoria.md).
 
 ![Analisi congiunta dell'esempio: curva H/V osservata con le curve dei migliori modelli delle tre ricerche e i tre profili Vs](img/31-congiunta-risultati.png)
 

@@ -11,7 +11,9 @@ consuma crediti e si paga solo se consegna le soluzioni.
 !!! tip "Provala subito con l'esempio"
     **File → Apri l'esempio** carica un progetto che ha già la curva H/V e l'analisi congiunta
     eseguita: apri la scheda **MASW + H/V** e sfoglia curva, risultati e verifica senza spendere
-    crediti. Per rifare la corsa basta **Avvia l'analisi congiunta**.
+    crediti. Per rifare la corsa basta **Avvia l'analisi congiunta**. Il giro completo, con i numeri e una schermata
+    per ogni passo, è in [Esempio di calcolo H/V](hv-esempio.md); modelli e soglie in
+    [Basi teoriche dell'analisi H/V](hv-teoria.md).
 
 ![Scheda MASW + H/V dell'esempio: la curva H/V nel progetto, i dati letti dal file e le scelte d'uso nel calcolo](img/35-congiunta-scheda.png)
 

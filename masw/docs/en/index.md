@@ -26,8 +26,9 @@ deeper than the array can reach. The **MASW + H/V** tab uses both:
   parameter identifiability, perturbed fixed assumptions, weights, stability of the calculation.
 
 The **example** (File → Open the example) already has the H/V curve and the analysis run: open
-the tab and look at the results without spending credits. Everything in
-[Joint MASW + H/V analysis](congiunta.md).
+the tab and look at the results without spending credits. How to use it in [Joint MASW + H/V analysis](congiunta.md),
+the example explained step by step in [H/V worked example](hv-esempio.md), models and thresholds in
+[Theory of the H/V analysis](hv-teoria.md).
 
 ![Joint analysis of the example: observed H/V curve with the curves of the best models of the three searches and the three Vs profiles](img/31-congiunta-risultati.png)
 

@@ -152,6 +152,11 @@ the half-space as bedrock and 1 % damping, is computed with 1D propagation in a 
 medium. For a homogeneous layer of thickness H on rigid bedrock the first resonance is at
 f~0~ = V~s~ / 4H.
 
+## Joint MASW + H/V analysis
+
+Diffuse-field H/V, Rayleigh ellipticity, joint objective function, neighbourhood search and verification have a page
+of their own: [Theory of the H/V analysis](hv-teoria.md).
+
 ## References
 
 - Park C.B., Miller R.D., Xia J. (1999). *Multichannel analysis of surface waves*.

@@ -151,6 +151,11 @@ con il semispazio come substrato e smorzamento dell'1 %, si calcola con la propa
 in un mezzo a strati. Per uno strato omogeneo di spessore H su substrato rigido la prima
 risonanza è a f~0~ = V~s~ / 4H.
 
+## Analisi congiunta MASW + H/V
+
+H/V da campo diffuso, ellitticità di Rayleigh, funzione obiettivo congiunta, ricerca per vicinati e verifica hanno una
+pagina propria: [Basi teoriche dell'analisi H/V](hv-teoria.md).
+
 ## Bibliografia
 
 - Park C.B., Miller R.D., Xia J. (1999). *Multichannel analysis of surface waves*.
