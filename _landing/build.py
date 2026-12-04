@@ -748,6 +748,12 @@ def main():
         dest.parent.mkdir(parents=True, exist_ok=True)
         dest.write_text(render(lang), encoding='utf-8')
         print(f'{lang}: {dest}')
+    # robots.txt con le sitemap di tutti i manuali pubblicati: senza, alla radice c'era solo la pagina 404 di GitHub
+    # Pages e i motori trovavano le pagine dei manuali soltanto seguendo i link.
+    mappe = sorted(d.name for d in out.iterdir() if (d / 'sitemap.xml').is_file())
+    righe = ['User-agent: *', 'Allow: /', ''] + [f'Sitemap: https://help.nx.geostru.ai/{m}/sitemap.xml' for m in mappe]
+    (out / 'robots.txt').write_text('\n'.join(righe) + '\n', encoding='utf-8')
+    print(f'robots.txt: {len(mappe)} sitemap')
 
 
 if __name__ == '__main__':

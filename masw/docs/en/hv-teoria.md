@@ -1,3 +1,7 @@
+---
+description: "Theory of the joint MASW + H/V analysis: the H/V curve (HVSR), diffuse-field H/V, Rayleigh ellipticity, objective function, neighbourhood search and verification."
+---
+
 # Theory of the H/V analysis
 
 This page summarises the models and criteria of the **joint MASW + H/V analysis**: what an H/V curve measures, how

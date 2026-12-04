@@ -1,3 +1,7 @@
+---
+description: "Basi teoriche dell'analisi congiunta MASW + H/V: curva H/V (HVSR), H/V da campo diffuso, ellitticità di Rayleigh, funzione obiettivo, ricerca per vicinati e verifica."
+---
+
 # Basi teoriche dell'analisi H/V
 
 Questa pagina riassume i modelli e i criteri dell'**analisi congiunta MASW + H/V**: che cosa misura una curva H/V, come

@@ -1,3 +1,7 @@
+---
+description: "Esempio di calcolo dell'analisi congiunta MASW + H/V (HVSR) in MASW NX, passo per passo con le schermate: curva, impostazioni, risultati, verifica e relazione."
+---
+
 # Esempio di calcolo H/V
 
 Questa pagina rifà passo per passo l'**analisi congiunta MASW + H/V** sul progetto di esempio dell'app, con le

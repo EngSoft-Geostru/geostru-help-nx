@@ -1,7 +1,7 @@
 site_name: "MASW NX — Prova MASW"
 site_url: "https://help.nx.geostru.ai/masw/"
 site_author: GeoStru
-site_description: "Manuale utente di MASW NX — elaborazione della prova MASW (Multichannel Analysis of Surface Waves): tracce SEG-2, SEG-Y, SU e ASCII, spettro velocità di fase – frequenza, picking della curva di dispersione delle onde di Rayleigh su più modi, inversione del profilo Vs, Vs,eq, categoria di sottosuolo NTC 2018 e NTC 2008, parametri elastici dinamici, relazione Word, DXF e PDF."
+site_description: "Manuale utente di MASW NX — prova MASW online e analisi congiunta MASW + H/V (HVSR): tracce SEG-2, SEG-Y, SU e ASCII, spettro f-v, picking della curva di dispersione su più modi, inversione del profilo Vs, H/V da campo diffuso, Vs,eq, categoria di sottosuolo NTC 2018 e NTC 2008, relazione Word, DXF e PDF."
 copyright: "© <script>document.write(new Date().getFullYear())</script> ENGSOFT SRL — GeoStru. Tutti i diritti riservati · <a href='https://geostru.ai/it/terms-of-service/' target='_blank' rel='noopener'>Condizioni d'uso</a> · <a href='https://geostru.ai/it/intellectual-property/' target='_blank' rel='noopener'>Proprietà intellettuale</a>"
 repo_name: EngSoft-Geostru/geostru-help-nx
 repo_url: https://github.com/EngSoft-Geostru/geostru-help-nx
@@ -62,6 +62,8 @@ plugins:
           build: true
           # site_name per-locale: senza, l'header delle pagine EN resta in italiano.
           site_name: "MASW NX — MASW survey"
+          # site_description per-locale: senza, le pagine EN avevano la description italiana.
+          site_description: "User manual of MASW NX — online MASW survey processing and joint MASW + H/V (HVSR) analysis: SEG-2, SEG-Y, SU and ASCII traces, f-v spectrum, dispersion-curve picking on several modes, Vs profile inversion, diffuse-field H/V, Vs,eq, NTC 2018 and NTC 2008 subsoil category, Word report, DXF and PDF."
           # ⚠️ Queste voci sono di MASW e devono coincidere, lettera per lettera, con le etichette
           # del nav qui sotto: una voce che non coincide non dà errori, resta in italiano e nessuno
           # avvisa. `mkdocs build` deve stampare «Translated 15 navigation elements» (tutte tranne Home).

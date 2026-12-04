@@ -1,3 +1,7 @@
+---
+description: "Worked example of the joint MASW + H/V (HVSR) analysis in MASW NX, step by step with screenshots: curve, settings, results, verification and report."
+---
+
 # H/V worked example
 
 This page walks step by step through the **joint MASW + H/V analysis** on the app's example project, with the

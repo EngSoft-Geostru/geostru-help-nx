@@ -1,3 +1,7 @@
+---
+description: "Joint MASW + H/V (HVSR) analysis in MASW NX: H/V curve import, comparison with the model, settings, the run with three searches and the analysis verification."
+---
+
 # Joint MASW + H/V analysis
 
 The **MASW + H/V** tab uses the dispersion curve together with a **single-station H/V curve** measured on the same site

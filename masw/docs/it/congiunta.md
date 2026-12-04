@@ -1,3 +1,7 @@
+---
+description: "Analisi congiunta MASW + H/V (HVSR) in MASW NX: import della curva H/V, confronto con il modello, impostazioni, corsa con tre ricerche e verifica dell'analisi."
+---
+
 # Analisi congiunta MASW + H/V
 
 La scheda **MASW + H/V** usa insieme la curva di dispersione e una curva **H/V a stazione singola** misurata sullo stesso
