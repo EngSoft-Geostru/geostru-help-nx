@@ -13,6 +13,8 @@ The **Assistant** button opens the chat. The assistant is an artificial intellig
 
 Before commenting on a value it reads it again from the current project. If the result is out of date, it says so instead of presenting it as valid.
 
+![The AI assistant panel open beside the project](img/18-assistente.jpg)
+
 ## What it can do
 
 ### Build and edit

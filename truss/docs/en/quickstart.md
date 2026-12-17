@@ -8,6 +8,8 @@ Open [Truss NX](https://nx.geostru.ai/truss/) and choose **File → New project*
 
 The project has eight nodes, thirteen members, a pin on the left and a roller on the right. Self-weight is enabled. The **Roof covering** and **Snow** load cases and NTC 2018 combinations are already present.
 
+![The File menu with New project, Open, Save and the examples](img/12-menu-file.jpg)
+
 ## 2. Check the model
 
 Go through the steps on the left:
@@ -27,6 +29,8 @@ Open **Analysis** and press **Calculate**. The operation is free.
 
 The server validates the project, solves all load cases and combinations and derives the ULS member checks. If the truss is a mechanism or a value is invalid, the analysis stops with an explicit message. Correct the indicated step and try again.
 
+![The Analysis step after a successful run](img/07-calcolo.jpg)
+
 ## 4. Read results and checks
 
 Use **Drawing views** in the centre:
@@ -40,11 +44,15 @@ With **Case**, choose a load case, a combination or **Envelope (N max / N min)**
 
 Utilisation is η = |N|/resistance: a member is verified if η ≤ 1. The **Checks** step shows the governing combination and check for every member.
 
+![The Checks step with the outcome and the utilisation of the members](img/09-verifiche.jpg)
+
 ## 5. Preview and report
 
 Open **Report and export**. **Preview** is free and shows the Word content in the central column, without the «Calculation code» block.
 
 With an up-to-date analysis, **Word report** downloads the complete document and uses **10 credits**. The **Layout**, **Axial forces (envelope)**, **Deformed shape** and **Checks** drawings are available in DXF at **10 credits per view**. An output that is not produced is not charged.
+
+![The Report and export step with the report preview](img/10-relazione.jpg)
 
 ## 6. Save
 
@@ -69,3 +77,5 @@ Replacement replaces nodes, members and supports and removes existing nodal load
 ---
 
 *Found an error on this page? [Let us know](mailto:info@geostru.ai) or open a [Pull Request](https://github.com/EngSoft-Geostru/geostru-help-nx/edit/main/truss/docs/en/quickstart.md).*
+
+![Preview of the generated Warren truss: 20 nodes, 37 members, 3 reactions](img/13-generatore-warren.jpg)

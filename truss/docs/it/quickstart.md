@@ -8,6 +8,8 @@ Apri [Truss NX](https://nx.geostru.ai/truss/) e scegli **File → Nuovo progetto
 
 Il progetto contiene otto nodi, tredici aste, una cerniera a sinistra e un carrello a destra. Il peso proprio è attivo. Le condizioni **Manto di copertura** e **Neve** e le combinazioni NTC 2018 sono già presenti.
 
+![Il menu File con Nuovo progetto, Apri, Salva e gli esempi](img/12-menu-file.jpg)
+
 ## 2. Controlla il modello
 
 Scorri i passi a sinistra:
@@ -27,6 +29,8 @@ Apri **Calcolo** e premi **Calcola**. L'operazione è gratuita.
 
 Il server valida il progetto, risolve tutte le condizioni e le combinazioni e ricava le verifiche SLU. Se la struttura è labile o un dato non è valido, il calcolo si ferma con un messaggio esplicito. Correggi il passo indicato e riprova.
 
+![Il passo Calcolo dopo un calcolo riuscito](img/07-calcolo.jpg)
+
 ## 4. Leggi risultati e verifiche
 
 Nel disegno centrale usa le **Viste del disegno**:
@@ -40,11 +44,15 @@ Con **Caso** scegli una condizione, una combinazione oppure **Inviluppo (N max /
 
 Lo sfruttamento è η = |N|/resistenza: l'asta è verificata se η ≤ 1. Il passo **Verifiche** mostra la combinazione e la verifica che governano ogni asta.
 
+![Il passo Verifiche con l’esito e lo sfruttamento delle aste](img/09-verifiche.jpg)
+
 ## 5. Anteprima e relazione
 
 Apri **Relazione ed export**. **Anteprima** è gratuita e mostra nella colonna centrale lo stesso contenuto del Word, senza il blocco «Codice di calcolo».
 
 Con un calcolo aggiornato, **Relazione Word** scarica il documento completo e consuma **10 crediti**. Le tavole **Schema**, **Sforzi (inviluppo)**, **Deformata** e **Verifiche** sono disponibili in DXF a **10 crediti per vista**. Un documento non prodotto non si paga.
+
+![Il passo Relazione ed export con l’anteprima della relazione](img/10-relazione.jpg)
 
 ## 6. Salva
 
@@ -69,3 +77,5 @@ La sostituzione rimpiazza nodi, aste e vincoli e toglie i carichi nodali esisten
 ---
 
 *Hai trovato un errore in questa pagina? [Segnalacelo](mailto:info@geostru.ai) o apri una [Pull Request](https://github.com/EngSoft-Geostru/geostru-help-nx/edit/main/truss/docs/it/quickstart.md).*
+
+![Anteprima della Warren generata: 20 nodi, 37 aste, 3 reazioni](img/13-generatore-warren.jpg)

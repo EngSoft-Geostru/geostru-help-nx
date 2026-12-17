@@ -22,6 +22,8 @@ An empty, truncated, oversized or unrecognised file is rejected and the project 
 
 Not every entry appears in every import: the report shows those relevant to the file.
 
+![The import report of a .tsl file in the Project step](img/17-importazione-rapporto.jpg)
+
 ## The report entry by entry
 
 ### Counts and results

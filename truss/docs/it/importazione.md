@@ -22,6 +22,8 @@ Un file vuoto, troncato, troppo grande o non riconosciuto viene rifiutato e il p
 
 Non tutte le voci compaiono in ogni importazione: il rapporto mostra quelle pertinenti al file.
 
+![Il rapporto di importazione di un file .tsl nel passo Progetto](img/17-importazione-rapporto.jpg)
+
 ## Il rapporto voce per voce
 
 ### Conteggi e risultati

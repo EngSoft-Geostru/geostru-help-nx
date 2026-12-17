@@ -40,6 +40,8 @@ Scegli una delle otto **Tipologie**, compila i **Parametri geometrici** e selezi
 
 **Sostituisci la geometria** applica il risultato. Se esiste già una geometria, la conferma elenca nodi, aste, vincoli e carichi nodali che si perdono. Condizioni, combinazioni, materiali, archivi e opzioni restano. Parametri impossibili, nodi coincidenti o una tipologia labile bloccano l'applicazione senza modificare il progetto.
 
+![Anteprima del generatore con i conteggi di nodi, aste e reazioni](img/13-generatore-warren.jpg)
+
 ### Nodi e aste
 
 Con **Aggiungi nodo** definisci **Id**, X e Y in metri. Con **Aggiungi asta** definisci **Id**, **Nodo 1**, **Nodo 2** e **Ruolo**. Il ruolo serve alle lunghezze libere automatiche.
@@ -61,6 +63,8 @@ Il riepilogo mostra n, m, r e 2n − (m + r). Il conteggio è un indicatore, non
 Sono disponibili profili I/H, angolari, doppi angolari, tubi circolari, rettangolari e quadri, sezioni rettangolari e circolari piene e sezioni generiche a poligoni. Il server calcola contorno, baricentro, area, inerzie, raggi d'inerzia, classe e curve pertinenti.
 
 Per una generica aggiungi **Campi pieni** e **Campi vuoti (fori)** non sovrapposti. I vertici si scrivono uno per riga come `x ; y`, in cm. L'asse verticale della sezione è nel piano della travatura.
+
+![Il catalogo NX dei profili, filtrato per nome](img/16-catalogo-profili.jpg)
 
 ### Assegnazione alle aste
 
@@ -118,6 +122,8 @@ Nella sezione **Coefficienti delle combinazioni** controlla γ per azioni sfavor
 
 Nella **Matrice delle combinazioni** una cella vuota vale 0. Puoi cambiare nome, tipo e coefficienti oppure usare **Aggiungi combinazione manuale**. Una combinazione che cita una condizione eliminata o inesistente blocca il calcolo. Senza combinazioni SLU non ci sono verifiche delle aste.
 
+![La matrice delle combinazioni generate secondo le NTC 2018](img/14-combinazioni-matrice.jpg)
+
 ## 7. Calcolo
 
 ![Il passo Calcolo dopo un calcolo riuscito](img/07-calcolo.jpg)
@@ -164,6 +170,8 @@ combinazione domanda, resistenza, η e i valori intermedi (λ, λ̄, χ o k_c, c
 
 Un avviso di snellezza oltre 200 non cambia da solo l'esito resistente. Il pannello **Verifiche** a destra riassume trazione, compressione e
 instabilità con lo sfruttamento massimo e l'asta che lo dà, e segnala le **Aste non verificabili**.
+
+![Il dettaglio della verifica di un’asta con i valori intermedi e un avviso](img/15-verifica-dettaglio.jpg)
 
 ## 10. Relazione ed export
 

@@ -40,6 +40,8 @@ Choose one of the eight **Truss types**, complete the **Geometric parameters** a
 
 **Replace geometry** applies the result. If a geometry already exists, confirmation lists the nodes, members, supports and nodal loads that will be lost. Load cases, combinations, materials, libraries and options are kept. Impossible parameters, coincident nodes or an unstable type block the operation without changing the project.
 
+![Generator preview with the counts of nodes, members and reactions](img/13-generatore-warren.jpg)
+
 ### Nodes and members
 
 With **Add node**, define **Id**, X and Y in metres. With **Add member**, define **Id**, **Node 1**, **Node 2** and **Role**. The role drives automatic buckling lengths.
@@ -61,6 +63,8 @@ The summary shows n, m, r and 2n − (m + r). The count is an indicator, not pro
 Available shapes are I/H, angle, double angle, circular, rectangular and square hollow sections, solid rectangles and circles, and generic polygonal sections. The server calculates outline, centroid, area, inertias, radii of gyration, class and relevant curves.
 
 For a generic section, add non-overlapping **Solid regions** and **Void regions (holes)**. Enter one vertex per line as `x ; y`, in cm. The vertical section axis lies in the truss plane.
+
+![The NX section catalogue, filtered by name](img/16-catalogo-profili.jpg)
 
 ### Member assignments
 
@@ -118,6 +122,8 @@ In **Combination factors**, check γ for unfavourable and favourable actions and
 
 In the **Combination matrix**, an empty cell means 0. You can change name, type and factors, or use **Add manual combination**. A combination referring to a deleted or missing load case stops the analysis. Without ULS combinations there are no member checks.
 
+![The matrix of the combinations generated to NTC 2018](img/14-combinazioni-matrice.jpg)
+
 ## 7. Analysis
 
 ![The Analysis step after a successful run](img/07-calcolo.jpg)
@@ -165,6 +171,8 @@ resistance, η and the intermediate values (λ, λ̄, χ or k_c, curve, N_cr, f_
 
 A slenderness warning above 200 does not by itself change the resistance result. The **Checks** panel on the right summarises tension,
 compression and buckling with the largest utilisation and the member that gives it, and lists the **Members that cannot be checked**.
+
+![The check detail of a member with the intermediate values and a warning](img/15-verifica-dettaglio.jpg)
 
 ## 10. Report and export
 

@@ -6,6 +6,8 @@ The drawing in the centre shows the truss as you build it. After the analysis it
 
 [**Open Truss NX**](https://nx.geostru.ai/truss/){ .md-button .md-button--primary }
 
+![Truss NX: the ten steps, the axial-force drawing and the checks panel](img/11-panoramica.jpg)
+
 ## Who it is for
 
 It is for the structural designer who needs to model and check a plane truss, from roof trusses to Warren girders and cantilever trusses. You can start from the **New project**, an example in the **File** menu, a generated geometry, free modelling or a `.tsl` file.

@@ -13,6 +13,8 @@ Il pulsante **Assistente** apre la chat. L'assistente è un sistema di intellige
 
 Prima di commentare un dato lo rilegge dal progetto corrente. Se il risultato non è aggiornato, lo segnala invece di presentarlo come valido.
 
+![Il pannello dell’assistente AI aperto accanto al progetto](img/18-assistente.jpg)
+
 ## Cosa può fare
 
 ### Costruire e modificare

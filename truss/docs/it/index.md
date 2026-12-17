@@ -6,6 +6,8 @@ Il disegno al centro mostra la travatura mentre la componi. Dopo il calcolo pres
 
 [**Apri Truss NX**](https://nx.geostru.ai/truss/){ .md-button .md-button--primary }
 
+![Truss NX: i dieci passi, il disegno degli sforzi e il pannello delle verifiche](img/11-panoramica.jpg)
+
 ## A chi serve
 
 Serve al progettista strutturale che deve modellare e verificare una travatura piana, dalle capriate di copertura alle travi Warren e alle mensole reticolari. Puoi partire dal progetto di **Nuovo**, da uno degli esempi del menu **File**, da una geometria generata, dal disegno libero oppure da un file `.tsl`.
