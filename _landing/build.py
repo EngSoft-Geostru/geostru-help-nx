@@ -151,6 +151,14 @@ APPS = {
         'es': 'Muros claveteados (soil nailing): fuerzas en los clavos, estabilidad interna por fases de excavación, arrancamiento, rotura de los clavos, deslizamiento, sismo',
         'ro': 'Pereți cu ancore pasive (soil nailing): forțe în ancore, stabilitate internă pe faze de excavare, smulgere, rupere, alunecare, seism',
         'pl': 'Ściany gwoździowane (soil nailing): siły w gwoździach, stateczność wewnętrzna w etapach wykopu, wyrywanie, zerwanie gwoździ, przesunięcie, sejsmika'}),
+    'truss': dict(name='Truss NX', langs=['it', 'en'], desc={
+        'it': 'Capriate e travature reticolari piane in acciaio e legno: analisi a bielle, combinazioni NTC 2018, verifiche EC3 ed EC5, importazione .tsl',
+        'en': 'Plane trusses in steel and timber: pin-jointed analysis, NTC 2018 combinations, EC3 and EC5 checks, .tsl import',
+        'de': 'Ebene Fachwerke und Dachbinder aus Stahl und Holz: Stabwerksanalyse, Kombinationen nach NTC 2018, Nachweise nach EC3 und EC5, .tsl-Import',
+        'fr': 'Fermes et treillis plans en acier et bois : analyse à barres articulées, combinaisons NTC 2018, vérifications EC3 et EC5, import .tsl',
+        'es': 'Cerchas y celosías planas de acero y madera: análisis de barras articuladas, combinaciones NTC 2018, verificaciones EC3 y EC5, importación .tsl',
+        'ro': 'Ferme și grinzi cu zăbrele plane din oțel și lemn: analiză cu bare articulate, combinații NTC 2018, verificări EC3 și EC5, import .tsl',
+        'pl': 'Kratownice płaskie stalowe i drewniane: analiza prętów przegubowych, kombinacje NTC 2018, sprawdzenia EC3 i EC5, import .tsl'}),
     'rsl3a': dict(name='RSL III A NX', langs=['it', 'en'], desc={
         'it': 'Ordinanza 55/2018: spettro MS3 regolarizzato contro spettro semplificato NTC 2018, condizioni ed esito',
         'en': 'Ordinance 55/2018: regularised MS3 spectrum versus NTC 2018 simplified spectrum, conditions and outcome',
@@ -275,7 +283,7 @@ APPS = {
 
 CATEGORIES = [
     ('general', ['pdm', 'atlante', 'computo']),
-    ('engineering', ['rpd']),
+    ('engineering', ['rpd', 'truss']),
     ('geotech', ['gdw', 'liquiter', 'loadcap', 'mdc', 'mp', 'mre', 'seismic', 'rsl', 'rsl3a', 'downhole', 'masw', 'hvsr', 'slope', 'srs', 'spw', 'snl']),
     ('rock', ['gms', 'rockmechanics', 'rockplane']),
     ('hydro', ['geotheis', 'hid', 'hydrogeo', 'runofflab']),
