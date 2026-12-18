@@ -48,7 +48,7 @@ Con **Aggiungi nodo** definisci **Id**, X e Y in metri. Con **Aggiungi asta** de
 
 Il server segnala identificativi duplicati, nodi coincidenti o isolati, aste doppie, estremi uguali, lunghezza nulla e riferimenti a nodi inesistenti. Eliminare un nodo non elimina le aste collegate: vanno corrette.
 
-Il riepilogo mostra n, m, r e 2n − (m + r). Il conteggio è un indicatore, non una prova di stabilità. Nel disegno **Schema** vedi numeri di nodi e aste, ruoli, vincoli e luce; clic su un elemento per aprirne la riga.
+Il riepilogo mostra n, m, r e 2n − (m + r). Il conteggio è un indicatore, non una prova di stabilità. Nel disegno **Schema** vedi numeri di nodi e aste, ruoli, vincoli e luce; clic su un elemento per aprirne la riga e la scheda dell'ispettore (vedi [Modificare dal disegno](#modificare-dal-disegno)).
 
 ## 3. Materiali e sezioni
 
@@ -108,9 +108,22 @@ Il server segnala vincoli su nodi inesistenti, righe doppie e righe che non bloc
 
 **Aggiungi condizione** e assegna **Nome**, **Categoria dell'azione** ed eventualmente **Durata del carico**. Le categorie sono G1, G2, manutenzione delle coperture, neve fino o oltre 1000 m, vento e variabile generica. La durata predefinita deriva dalla categoria e serve a kmod del legno.
 
-Con **Aggiungi carico** inserisci nodo, Fx e Fy in kN. Un carico di gravità ha **Fy negativo**. I carichi sono solo nodali: una pressione di copertura va prima convertita in forze sui nodi.
+Con **Aggiungi carico** inserisci nodo, Fx e Fy in kN. Un carico di gravità ha **Fy negativo**. I carichi del motore sono nodali: le pressioni di copertura le converte il riquadro **Carichi di copertura** qui sotto, e dal disegno puoi caricare più nodi insieme (vedi [Modificare dal disegno](#modificare-dal-disegno)).
 
 Il server controlla Id riservati o duplicati, nomi doppi, nodi inesistenti e carichi nulli. Nello **Schema** le forze sono raggruppate per nodo e condizione.
+
+### Carichi di copertura
+
+![I carichi di copertura generati da kN/m²](img/20-copertura.jpg)
+
+Invece di scrivere i carichi nodo per nodo puoi darli per unità di superficie e lasciare la ripartizione al programma.
+
+- **Interasse delle capriate** in m e **aste caricate**: per difetto quelle con ruolo *Corrente superiore*, oppure un elenco di Id.
+- **G2 manto** in kN/m² misurati sulla superficie inclinata (manto, listelli, isolante…).
+- **Neve** secondo le NTC 2018 §3.4: zona, quota del sito, C_E e C_t; μ₁ si calcola dalla pendenza di ogni falda e q_s si applica sulla proiezione orizzontale. In alternativa scrivi direttamente q_s (obbligatorio sopra i 1500 m). Su una copertura a due falde il programma crea i tre casi alternativi i, ii e iii, con metà neve su una falda.
+- **Vento** come pressione normale alla falda sopravento e sottovento, in kN/m² (positiva verso la copertura, negativa in depressione), nelle due direzioni.
+
+**Genera carichi** crea le condizioni marcate *generata*: ogni arcareccio porta metà del carico a ciascuno dei due nodi dell'asta. Il riepilogo mostra q_sk, μ₁ e q_s per falda e le risultanti di ogni condizione. Le combinazioni generate si aggiornano da sole: neve e vento entrano subito nel calcolo, e le condizioni dello stesso tipo (i tre casi di neve, le due direzioni del vento) non si sommano fra loro. Una nuova generazione riscrive le condizioni generate, comprese le modifiche fatte a mano; le condizioni create da te restano, quindi togli quelle che i carichi di copertura sostituiscono, o li conteresti due volte. I parametri si salvano nel progetto e la relazione li riporta.
 
 ## 6. Combinazioni
 
@@ -191,6 +204,22 @@ La **Tavola DXF** offre **Schema**, **Sforzi (inviluppo)**, **Deformata** e **Ve
 | **Verifiche** | sfruttamento massimo: verde ≤ 0,7; giallo ≤ 1; rosso > 1; grigio non verificabile | inviluppo delle combinazioni SLU |
 
 Dopo una modifica agli ingressi, le viste di risultato restano associate all'ultimo calcolo e lo stato diventa **Non aggiornata**: ricalcola prima di usarle.
+
+## Modificare dal disegno
+
+![L'ispettore aperto sul nodo di colmo](img/19-ispettore.jpg)
+
+Il disegno centrale non è solo una vista. In ogni passo un **clic su un nodo o su un'asta** apre a destra una scheda con i suoi dati: le modifiche si salvano subito, come nelle tabelle.
+
+- **Nodo**: coordinate X e Y, vincolo (libero, cerniera, carrello che blocca y, carrello che blocca x) e una riga per ogni condizione di carico con **Fx** e **Fy** in kN. Fy è positiva verso l'alto, quindi un carico verticale va con il segno meno. Se non ci sono condizioni, la scheda ne crea una.
+- **Asta**: nodi di estremità, lunghezza, inclinazione, materiale, sezione e ruolo.
+- **Risultati**: a calcolo aggiornato la scheda dell'asta mostra N massimo e minimo con la combinazione che li dà, l'esito della verifica, lo sfruttamento e la verifica che governa; **Dettaglio della verifica** apre il calcolo completo nel passo Verifiche. Per un nodo vincolato mostra le reazioni minime e massime, per ogni nodo lo spostamento massimo nelle combinazioni SLE.
+
+**Più elementi insieme.** Maiuscolo+clic (o Ctrl+clic) aggiunge un nodo o un'asta alla scelta. Con più nodi, i carichi scritti valgono per tutti: è il modo rapido di caricare l'intero corrente superiore. Un campo con valori diversi resta vuoto con la scritta «diversi» e, se non lo tocchi, non cambia.
+
+**Spostare un nodo.** Nella vista Schema trascina un nodo: le aste lo seguono e le coordinate si agganciano a un passo tondo legato alla luce (per esempio 5 cm su una capriata di 8 m). Tieni premuto Alt per spostarlo senza aggancio.
+
+**Annulla e Ripeti.** Le frecce in testa alla scheda, o Ctrl+Z e Ctrl+Y fuori dai campi, annullano e ripetono le modifiche fatte dal disegno. Se nel frattempo la stessa parte del progetto è cambiata da una tabella o dall'assistente, l'annullamento si rifiuta per non cancellare quel lavoro.
 
 ---
 

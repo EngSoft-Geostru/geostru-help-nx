@@ -4,7 +4,7 @@ Validation documents scope, theoretical basis, test cases and known deviations o
 
 It is not certification: no third-party body is involved. It does not replace checking of the model, data and results by the designer who signs the project.
 
-The general reference is [Calculation code validation](https://geostru.ai/en/validation/). Engine version **1.1.0** and the application version are printed in the «Calculation code» block of every report.
+The general reference is [Calculation code validation](https://geostru.ai/en/validation/). Engine version **1.2.0** and the application version are printed in the «Calculation code» block of every report.
 
 ## What has been tested
 

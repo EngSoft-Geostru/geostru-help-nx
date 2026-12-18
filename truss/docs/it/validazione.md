@@ -4,7 +4,7 @@ La validazione documenta campo d'impiego, basi teoriche, casi di prova e scarti 
 
 Non è una certificazione: nessun ente terzo è coinvolto. Non sostituisce il controllo del modello, dei dati e dei risultati da parte di chi firma il progetto.
 
-Il riferimento generale è la pagina [Validazione del codice di calcolo](https://geostru.ai/en/validation/). La versione **1.1.0** del motore e la versione dell'applicazione sono stampate nel blocco «Codice di calcolo» di ogni relazione.
+Il riferimento generale è la pagina [Validazione del codice di calcolo](https://geostru.ai/en/validation/). La versione **1.2.0** del motore e la versione dell'applicazione sono stampate nel blocco «Codice di calcolo» di ogni relazione.
 
 ## Che cosa è stato provato
 

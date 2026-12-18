@@ -48,7 +48,7 @@ With **Add node**, define **Id**, X and Y in metres. With **Add member**, define
 
 The server reports duplicate identifiers, coincident or isolated nodes, duplicate members, identical ends, zero length and references to missing nodes. Deleting a node does not delete connected members: they must be corrected.
 
-The summary shows n, m, r and 2n − (m + r). The count is an indicator, not proof of stability. The **Layout** drawing shows node and member numbers, roles, supports and span; click an element to open its row.
+The summary shows n, m, r and 2n − (m + r). The count is an indicator, not proof of stability. The **Layout** drawing shows node and member numbers, roles, supports and span; click an element to open its row and the inspector panel (see [Editing from the drawing](#editing-from-the-drawing)).
 
 ## 3. Materials and sections
 
@@ -108,9 +108,22 @@ The server reports supports on missing nodes, duplicate rows and rows that restr
 
 Choose **Add load case** and assign **Name**, **Action category** and optionally **Load duration**. Categories are G1, G2, roof maintenance, snow up to or above 1000 m, wind and generic variable. The default duration derives from the category and is used for timber kmod.
 
-With **Add load**, enter node, Fx and Fy in kN. A gravity load has **negative Fy**. Loads are nodal only: a roof pressure must first be converted into nodal forces.
+With **Add load**, enter node, Fx and Fy in kN. A gravity load has **negative Fy**. The engine works with nodal loads: roof pressures are converted by the **Roof loads** panel below, and from the drawing you can load several nodes at once (see [Editing from the drawing](#editing-from-the-drawing)).
 
 The server checks reserved or duplicate Ids, duplicate names, missing nodes and zero loads. In **Layout**, forces are grouped by node and load case.
+
+### Roof loads
+
+![Roof loads generated from kN/m²](img/20-copertura.jpg)
+
+Instead of typing loads node by node you can give them per unit area and let the program distribute them.
+
+- **Truss spacing** in m and **loaded members**: by default those with the *Top chord* role, or a list of Ids.
+- **G2 roofing** in kN/m² measured on the sloping surface (covering, battens, insulation…).
+- **Snow** to NTC 2018 §3.4: zone, site altitude, C_E and C_t; μ₁ is computed from the slope of each pitch and q_s acts on the horizontal projection. Alternatively type q_s directly (required above 1500 m). On a duo-pitch roof the program creates the three alternative cases i, ii and iii, with half snow on one pitch.
+- **Wind** as a pressure normal to the windward and leeward pitch, in kN/m² (positive towards the roof, negative for suction), in both directions.
+
+**Generate loads** creates load cases marked *generated*: each purlin carries half of the load to each of the member's two nodes. The summary shows q_sk, μ₁ and q_s per pitch and the resultants of each load case. The generated combinations update by themselves: snow and wind enter the analysis at once, and load cases of the same kind (the three snow cases, the two wind directions) are never added together. Generating again rewrites the generated load cases, hand edits included; the load cases you created stay, so remove those the roof loads replace or you would count them twice. The parameters are saved in the project and the report lists them.
 
 ## 6. Combinations
 
@@ -192,6 +205,22 @@ The **DXF drawing** offers **Layout**, **Axial forces (envelope)**, **Deformed s
 | **Checks** | maximum utilisation: green ≤ 0.7; yellow ≤ 1; red > 1; grey not checkable | envelope of ULS combinations |
 
 After an input change, result views still belong to the last analysis and the status becomes **Out of date**: recalculate before using them.
+
+## Editing from the drawing
+
+![The inspector open on the ridge node](img/19-ispettore.jpg)
+
+The central drawing is more than a view. In every step, **clicking a node or a member** opens a panel on the right with its data: changes are saved at once, as in the tables.
+
+- **Node**: X and Y coordinates, support (free, pin, roller fixing y, roller fixing x) and one row per load case with **Fx** and **Fy** in kN. Fy is positive upwards, so a vertical load takes a minus sign. If there are no load cases, the panel creates one.
+- **Member**: end nodes, length, slope, material, section and role.
+- **Results**: with up-to-date results the member panel shows maximum and minimum N with the combination that gives them, the check outcome, the utilisation and the governing check; **Check details** opens the full calculation in the Checks step. For a supported node it shows the minimum and maximum reactions, for every node the maximum displacement in the SLS combinations.
+
+**Several elements at once.** Shift+click (or Ctrl+click) adds a node or a member to the selection. With several nodes, the loads you type apply to all of them: it is the quick way to load the whole top chord. A field with different values stays empty with the word «mixed» and, if you leave it alone, nothing changes.
+
+**Moving a node.** In the Layout view, drag a node: the members follow it and the coordinates snap to a round step related to the span (for example 5 cm on an 8 m truss). Hold Alt to move it without snapping.
+
+**Undo and Redo.** The arrows at the top of the panel, or Ctrl+Z and Ctrl+Y outside the fields, undo and redo the changes made from the drawing. If the same part of the project has meanwhile been changed from a table or by the assistant, the undo is refused so as not to erase that work.
 
 ---
 
